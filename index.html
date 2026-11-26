@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fuera de Juego · Fútbol + Apuestas</title>
+  <meta name="description" content="Fuera de Juego: campaña contra las apuestas online en el fútbol. Autotest, información y dónde pedir ayuda en la provincia de Santa Fe.">
+  <meta name="theme-color" content="#358D51">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Fuera de Juego, inicio">
+        <img src="assets/logo-positivo.svg" alt="" class="brand__logo" width="42" height="48">
+        <span class="brand__text">
+          <strong>FÚTBOL + APUESTAS</strong>
+          <span>Fuera de juego</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#test">autotest</a>
+        <a href="#problema">el problema</a>
+        <a href="#futbol">fútbol + apuestas</a>
+        <a href="#senales">síntomas</a>
+        <a href="#testimonios">testimonios</a>
+        <a href="penales.html" class="nav__tp">jugá</a>
+        <a href="proyecto.html" class="nav__tp">nuestro TP</a>
+        <a href="#ayuda" class="nav__cta"><span>pedir ayuda</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="flow">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero tex" id="inicio" data-fixed="-3">
+      <svg class="hero__bg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <polygon class="hero__band" points="0,101 100,51 100,100 0,100" fill="#358D51"/>
+        <polygon points="86,53 100,53 100,100 74,100" fill="#3BB86B" opacity=".45"/>
+        <polygon class="hero__line" points="0,99 100,49.2 100,51.4 0,101.2" fill="#ED1C24"/>
+        <polygon class="hero__wedge" points="0,86 16,100 0,100" fill="#ED1C24"/>
+      </svg>
+      <div class="corner corner--hero">
+        <button class="logo-kick" type="button" aria-label="Patear la ficha">
+          <svg class="logo-anim" viewBox="42.43 232.49 213.62 244.03" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo de Fuera de Juego: una persona pateando una ficha de casino"><g class="logo-anim__kicker"><path d="M83.19 361.70C83.19 372.40 74.51 381.08 63.81 381.08C53.10 381.08 44.43 372.40 44.43 361.70C44.43 350.99 53.10 342.31 63.81 342.31C74.51 342.31 83.19 350.99 83.19 361.70" fill="#231f20" stroke="none"/><path d="M251.53 461.53C253.43 461.52 254.04 464.10 252.34 464.94C239.85 471.08 225.80 474.52 210.94 474.52C198.96 474.52 187.50 472.27 176.96 468.18C171.61 466.11 166.50 463.57 161.68 460.60C143.64 449.49 129.64 432.45 122.39 412.20C122.23 411.73 122.06 411.27 121.90 410.80C121.57 409.81 120.44 409.32 119.49 409.74C118.98 409.96 118.48 410.20 117.99 410.44C103.41 417.56 93.37 432.52 93.37 449.83C93.37 451.90 93.51 453.93 93.79 455.92C94.05 457.85 91.54 458.77 90.49 457.14C86.08 450.30 83.52 442.16 83.52 433.43C83.52 422.31 87.66 412.17 94.47 404.45C95.21 403.61 95.99 402.80 96.78 402.03C97.08 401.74 97.37 401.46 97.67 401.19C98.49 400.43 98.46 399.12 97.58 398.44C91.14 393.47 85.37 387.69 80.42 381.24C79.26 379.73 80.92 377.70 82.63 378.52C87.85 381.05 94.09 383.58 101.29 385.59C110.47 388.17 118.71 389.21 125.33 389.58C125.84 389.36 126.28 389.18 126.79 388.96C133.27 381.32 137.17 371.44 137.17 360.65C137.17 350.99 134.04 342.05 128.73 334.81C124.09 328.45 117.77 323.40 110.43 320.29C108.64 319.53 109.17 316.85 111.11 316.84L111.20 316.84C120.22 316.84 128.61 319.57 135.58 324.25C147.30 332.11 155.01 345.48 155.01 360.65C155.01 369.16 152.58 377.11 148.38 383.83C147.52 385.21 148.80 386.93 150.37 386.51C157.90 384.53 165.06 381.64 171.72 377.96C200.72 361.94 220.36 331.06 220.36 295.59C220.36 292.65 220.23 289.75 219.96 286.88C219.90 286.24 219.84 285.61 219.77 284.99C218.43 273.01 214.84 261.72 209.43 251.54C208.52 249.82 210.56 248.08 212.11 249.26C222.15 256.94 230.59 266.61 236.86 277.66C239.49 282.30 241.74 287.18 243.55 292.26C245.47 297.63 249.09 312.43 249.04 323.98C248.97 339.46 242.41 366.56 220.36 387.33C199.53 406.96 175.41 411.00 165.07 411.94C163.73 412.07 162.98 413.56 163.71 414.69C168.92 422.87 177.52 433.87 190.97 443.27C213.86 459.27 237.93 461.63 251.53 461.53" fill="#231f20" stroke="none"/></g><g class="logo-anim__chip"><path d="M130.04 275.73L121.75 278.12C120.79 274.99 120.27 271.66 120.27 268.20C120.27 265.16 120.67 262.21 121.43 259.40L121.43 259.40L129.73 261.79C129.18 263.84 128.90 265.99 128.90 268.20C128.90 270.82 129.30 273.35 130.04 275.73" fill="#231f20" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M147.38 244.01C142.93 245.22 138.98 247.63 135.88 250.85L129.74 244.79C133.92 240.46 139.25 237.25 145.23 235.65L147.38 244.01" fill="#231f20" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M178.25 244.79L172.06 250.80C168.78 247.41 164.57 244.94 159.83 243.81L161.97 235.45C168.28 236.97 173.89 240.27 178.25 244.79" fill="#231f20" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M187.73 268.23C187.73 271.68 187.21 275.02 186.25 278.15L177.95 275.75C178.70 273.38 179.10 270.85 179.10 268.23C179.10 266.02 178.81 263.87 178.27 261.82L186.57 259.42C187.32 262.23 187.73 265.18 187.73 268.23" fill="#231f20" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M177.75 292.18C173.46 296.43 168.04 299.54 161.97 301.01L159.83 292.65C164.35 291.57 168.40 289.27 171.60 286.11L177.75 292.18" fill="#231f20" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M147.38 292.44L145.23 300.81C139.29 299.21 134.00 296.04 129.83 291.76L136.02 285.75C139.10 288.90 143.00 291.25 147.38 292.44" fill="#231f20" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M177.95 275.75L186.25 278.15C184.60 283.52 181.64 288.32 177.75 292.18L171.60 286.11C168.40 289.27 164.35 291.57 159.83 292.65L161.97 301.01C159.42 301.63 156.75 301.96 154.00 301.96C150.97 301.96 148.02 301.56 145.23 300.81L147.38 292.44C143.00 291.25 139.10 288.90 136.02 285.75L129.83 291.76C126.14 287.97 123.34 283.33 121.75 278.15L130.04 275.75C129.30 273.38 128.90 270.85 128.90 268.23C128.90 266.02 129.18 263.87 129.73 261.82L121.43 259.42C122.93 253.84 125.84 248.83 129.74 244.79L135.88 250.85C138.98 247.63 142.93 245.22 147.38 244.01L145.23 235.65C148.02 234.89 150.97 234.49 154.00 234.49C156.75 234.49 159.42 234.82 161.97 235.45L159.83 243.81C164.57 244.94 168.78 247.41 172.06 250.80L178.25 244.79C182.16 248.83 185.06 253.84 186.57 259.42L178.27 261.82C178.81 263.87 179.09 266.02 179.09 268.23C179.09 270.85 178.70 273.38 177.95 275.75" fill="#ed1c24" stroke="#231f20" stroke-width="1.33" stroke-linejoin="round"/><path d="M179.09 268.23C179.09 270.85 178.70 273.38 177.95 275.75C176.70 279.73 174.50 283.27 171.60 286.11C168.40 289.27 164.35 291.57 159.83 292.65C157.96 293.09 156.01 293.33 154.00 293.33C151.71 293.33 149.48 293.02 147.38 292.44C143.00 291.25 139.10 288.90 136.02 285.75C133.31 282.97 131.24 279.56 130.04 275.75C129.30 273.38 128.90 270.85 128.90 268.23C128.90 266.02 129.18 263.87 129.73 261.82C130.82 257.64 132.98 253.88 135.88 250.85C138.98 247.63 142.93 245.22 147.38 244.01C149.48 243.43 151.71 243.13 154.00 243.13C156.01 243.13 157.96 243.37 159.83 243.81C164.57 244.94 168.78 247.41 172.06 250.80C174.99 253.83 177.16 257.61 178.27 261.82C178.81 263.87 179.09 266.02 179.09 268.23" fill="#231f20" stroke="#ffffff" stroke-width="2.66" stroke-linejoin="round"/></g></svg>
+        </button>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title anim-in" style="--d:.05s">FÚTBOL + APUESTAS</h1>
+          <p class="hero__sub anim-in" style="--d:.2s">Fuera de juego</p>
+          <p class="hero__lead anim-in" style="--d:.35s">Somos una campaña contra las apuestas online en el fútbol, que incentivan a los chicos a apostar sin saber lo perjudicial que puede llegar a ser.</p>
+          <div class="hero__actions anim-in" style="--d:.5s">
+            <a href="#perfil" class="btn btn--yellow"><span>elegí tu jugada</span></a>
+            <a href="#ayuda" class="btn btn--white"><span>pedir ayuda</span></a>
+          </div>
+        </div>
+
+        <div class="hero__18">
+          <p class="mega18 anim-pop" aria-label="Más 18">+18</p>
+          <p class="claim anim-in" style="--d:.7s">sí sos menor<br><strong>MEJOR</strong><br>no apuestes</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CARTEL LED DE ESTADIO ===== -->
+    <div class="led" data-fixed="-2" aria-label="Cartel animado: los mensajes de las casas de apuestas, tachados">
+      <div class="led__track" aria-hidden="true">
+        <div class="led__group">
+          <span class="led__ad">APOSTÁ YA</span><span class="led__ok">sí sos menor MEJOR no apuestes</span>
+          <span class="led__ad">BONO DE BIENVENIDA</span><span class="led__ok">la casa siempre gana</span>
+          <span class="led__ad">CUOTA x2.50</span><span class="led__ok">+18</span>
+          <span class="led__ad">GANÁ CON TU EQUIPO</span><span class="led__ok">hablarlo es el primer pase</span>
+        </div>
+        <div class="led__group">
+          <span class="led__ad">APOSTÁ YA</span><span class="led__ok">sí sos menor MEJOR no apuestes</span>
+          <span class="led__ad">BONO DE BIENVENIDA</span><span class="led__ok">la casa siempre gana</span>
+          <span class="led__ad">CUOTA x2.50</span><span class="led__ok">+18</span>
+          <span class="led__ad">GANÁ CON TU EQUIPO</span><span class="led__ok">hablarlo es el primer pase</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ELEGÍ TU JUGADA (recorrido por perfil) ===== -->
+    <section class="sec sec--band tex" id="perfil" data-fixed="-1">
+      <div class="container">
+        <p class="label">elegí tu jugada</p>
+        <h2 class="title">¿Quién entra a la cancha?</h2>
+
+        <div class="doors" role="group" aria-label="Elegí tu perfil">
+          <button class="door door--yellow" data-path="joven" aria-pressed="false">
+            <span class="door__tri" aria-hidden="true"></span>
+            <span class="door__title">tengo menos de 18</span>
+          </button>
+          <button class="door door--green" data-path="familia" aria-pressed="false">
+            <span class="door__tri" aria-hidden="true"></span>
+            <span class="door__title">soy familia o docente</span>
+          </button>
+          <button class="door door--red" data-path="info" aria-pressed="false">
+            <span class="door__tri" aria-hidden="true"></span>
+            <span class="door__title">quiero informarme</span>
+          </button>
+        </div>
+
+        <div class="route" data-route hidden>
+          <p class="route__head"><strong data-route-title></strong> <button class="linkbtn" data-route-reset>cambiar</button></p>
+          <ol class="route__steps" data-route-steps></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUTOTEST ===== -->
+    <section class="sec tex" id="test" data-key="test">
+      <div class="container container--narrow">
+        <p class="label label--center">autotest</p>
+        <h2 class="title title--center">¿Estás en fuera de juego?</h2>
+        <p class="lead lead--center">10 preguntas sobre tu relación con las apuestas. Respondé con sinceridad: nadie ve tus respuestas, no se guardan ni se envían.</p>
+
+        <div class="quiz" id="quiz">
+          <div class="corner corner--quiz" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+
+          <div class="quiz__screen is-active" data-screen="start">
+            <div class="quiz__intro">
+              <div class="chip-spin" aria-hidden="true"><span>+18</span></div>
+              <p>Pensá en los <strong>últimos 6 meses</strong>. Si nunca apostaste, igual podés hacerlo para conocer las señales, o hacerlo pensando en alguien cercano.</p>
+              <button class="btn btn--yellow" data-start><span>empezar test</span></button>
+            </div>
+          </div>
+
+          <div class="quiz__screen" data-screen="questions">
+            <div class="quiz__progress"><span data-bar></span></div>
+            <p class="quiz__count" data-count-label>Pregunta 1 de 10</p>
+            <h3 class="quiz__q" data-question></h3>
+            <div class="quiz__options" data-options role="group" aria-label="Opciones de respuesta"></div>
+            <button class="quiz__back" data-back>← volver</button>
+          </div>
+
+          <div class="quiz__screen" data-screen="result">
+            <div class="result" data-result>
+              <span class="result__badge" data-result-badge></span>
+              <h3 data-result-title></h3>
+              <p data-result-text></p>
+              <div class="result__help">
+                <a href="tel:08002685640" class="btn btn--yellow"><span>llamar al 0800-268-5640</span></a>
+                <a href="https://wa.me/5493415407653" target="_blank" rel="noopener" class="btn btn--white"><span>escribir por WhatsApp</span></a>
+              </div>
+              <div class="result__actions">
+                <button class="linkbtn" data-restart>hacer de nuevo</button>
+                <a href="https://www.santafe.gob.ar/ms/juegocompulsivo/autotest/" target="_blank" rel="noopener" class="linkbtn">autotest oficial de Santa Fe ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="disclaimer">Este test es orientativo y no reemplaza el diagnóstico de un profesional de la salud. Está basado en las preguntas del autotest del Gobierno de Santa Fe.</p>
+      </div>
+    </section>
+
+    <!-- ===== EL PROBLEMA ===== -->
+    <section class="sec sec--band tex" id="problema" data-key="problema">
+      <div class="container">
+        <p class="label">el problema</p>
+        <h2 class="title">Del casino a la palma de la mano</h2>
+
+        <div class="split">
+          <div class="reveal">
+            <p class="tldr">Antes había que entrar a un casino con control de edad. Hoy las apuestas están en el celular de los pibes, <mark>a un clic</mark>.</p>
+            <details class="more">
+              <summary><span>leer más</span></summary>
+              <div class="more__body">
+                <p>Lo que antes requería entrar a un casino con control de edad, hoy está presente en la palma de la mano. A través del celular, las billeteras virtuales y la complicidad de intermediarios digitales —los denominados <em>«cajeros»</em> en redes sociales—, las plataformas de juego clandestino lograron infiltrarse en la rutina cotidiana de los jóvenes.</p>
+                <p>Estimuladas por la publicidad de influencers y streamers deportivos, las apuestas dejaron de ser una curiosidad aislada para convertirse en una dinámica grupal habitual en patios y recreos, arrastrando a chicos y chicas a dinámicas de endeudamiento y dependencia antes de cumplir la mayoría de edad.</p>
+                <p><strong>Ojo:</strong> en Argentina solo son legales las plataformas con extensión <strong>.bet.ar</strong>, y ninguna es para menores de 18.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="swatches reveal" role="list">
+            <div class="swatch swatch--green" role="listitem">
+              <p class="swatch__num"><span data-count="1">1</span>/<span data-count="5">5</span></p>
+              <p class="swatch__txt">adolescentes rosarinos apuestan</p>
+            </div>
+            <div class="swatch swatch--yellow" role="listitem">
+              <p class="swatch__num"><span data-count="1">1</span>/<span data-count="4">4</span></p>
+              <p class="swatch__txt">adolescentes en Argentina apostó alguna vez <small>UNICEF, 2025</small></p>
+            </div>
+            <div class="swatch swatch--red" role="listitem">
+              <p class="swatch__num"><span data-count="60">60</span>%</p>
+              <p class="swatch__txt">de los adolescentes está expuesto a apuestas online <small>Cruz Roja Arg., 2025</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FÚTBOL + APUESTAS ===== -->
+    <section class="sec tex" id="futbol" data-key="futbol">
+      <div class="container">
+        <p class="label">fútbol + apuestas</p>
+        <h2 class="title">La camiseta también juega</h2>
+
+        <div class="split">
+          <div class="reveal">
+            <p class="tldr">Las casas de apuestas visten a los clubes más grandes del país. Cuando tu ídolo te dice que apuestes, <mark>parece parte del partido</mark>.</p>
+            <details class="more">
+              <summary><span>leer más</span></summary>
+              <div class="more__body">
+                <p>El fútbol, como uno de los espacios de mayor consumo cultural y mediático, se convierte en una plataforma clave para la expansión de este negocio. Las casas de apuestas no solo forman parte del entretenimiento: son sponsors de equipos, ligas y figuras reconocidas, lo que influye fuerte sobre los adolescentes y naturaliza estas prácticas.</p>
+                <p>Es una industria multimillonaria que pasó a financiar el fútbol profesional, y eso genera tensión entre los intereses económicos y el impacto social: apostar puede derivar en endeudamiento, problemas de salud mental y adicción.</p>
+                <p>En Rosario, una de las principales casas de apuestas es el Casino City Center, que usa como caras de sus publicidades a ídolos del fútbol local.</p>
+                <p><strong>Tres ideas clave:</strong> la <em>normalización</em> (están en camisetas, estadios y transmisiones), los <em>jóvenes y el celular</em> (apostar es inmediato y los controles no alcanzan) y la <em>dependencia económica</em> (el deporte depende cada vez más de esa plata).</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="shirt reveal">
+            <p class="shirt__head">¿quién está en la camiseta?</p>
+            <ul class="sponsor-list">
+              <li><span>Betsson</span><em>Boca · Racing</em></li>
+              <li><span>Betano</span><em>River Plate</em></li>
+              <li><span>bplay</span><em>Liga Profesional · Consejo Federal</em></li>
+              <li><span>BetWarrior</span><em>Selección Argentina</em></li>
+              <li><span>Sportsbet</span><em>Independiente</em></li>
+              <li><span>City Center</span><em>Newell's · Central</em></li>
+            </ul>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- ===== SÍNTOMAS ===== -->
+    <section class="sec sec--band sec--band-alt tex" id="senales" data-key="senales">
+      <div class="container">
+        <p class="label">síntomas</p>
+        <h2 class="title">No es una mala racha</h2>
+        <p class="tldr tldr--wide reveal">Primero se va la plata. Después, la cabeza. Al final, <mark>la gente que querés</mark>.</p>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>en la plata</h3>
+            <p>Deudas, plata que era para otra cosa, pedir prestado.</p>
+          </article>
+          <article class="card reveal">
+            <h3>en la cabeza</h3>
+            <p>Ansiedad, problemas de sueño y mentir para ocultarlo.</p>
+          </article>
+          <article class="card reveal">
+            <h3>con los demás</h3>
+            <p>Aislarse, peleas en casa, dejar la escuela.</p>
+          </article>
+        </div>
+
+        <details class="more more--center reveal">
+          <summary><span>ver señales de alerta</span></summary>
+          <div class="more__body">
+            <ul class="checks">
+            <li>Cambios bruscos de humor o de conducta</li>
+            <li>Negar el problema</li>
+            <li>Perder interés en la escuela o el trabajo</li>
+            <li>Aislarse</li>
+            <li>Frustración o irritabilidad al perder</li>
+            <li>Mentir sobre la plata o borrar movimientos</li>
+          </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIOS ===== -->
+    <section class="sec tex" id="testimonios" data-key="testimonios">
+      <div class="container">
+        <p class="label">testimonios</p>
+        <h2 class="title">Pibes que cortaron a tiempo</h2>
+
+        <div class="slider" data-slider>
+          <div class="slider__track">
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“Empecé porque apostaban todos mis amigos”</p>
+              <p class="story__txt">Al principio eran montos chicos y parecía un juego. Después empecé a apostar cada vez más seguido y me ponía de mal humor cuando perdía. Hablarlo con un adulto me ayudó a frenar.</p>
+              <footer>Tomás, 16 años</footer>
+            </blockquote>
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“Usaba plata que no era para apostar”</p>
+              <p class="story__txt">Empecé usando lo que me sobraba. Después terminé gastando plata que tenía para otras cosas. Ahí entendí que ya no lo estaba controlando.</p>
+              <footer>Anónimo, 17 años</footer>
+            </blockquote>
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“No podía mirar un partido sin apostar”</p>
+              <p class="story__txt">Antes miraba fútbol porque me gustaba. Después solo pensaba en cuánto podía ganar. Cuando dejé las apuestas, volví a disfrutar los partidos sin estar pendiente del resultado por plata.</p>
+              <footer>Benjamín, 15 años</footer>
+            </blockquote>
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“Pensaba que podía recuperar lo perdido”</p>
+              <p class="story__txt">Cada vez que perdía decía que con la próxima apuesta lo recuperaba. Pero terminaba perdiendo más. Pedir ayuda fue lo que me permitió cortar con eso.</p>
+              <footer>Lautaro, 17 años</footer>
+            </blockquote>
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“Lo hacía a escondidas”</p>
+              <p class="story__txt">Me daba vergüenza contar que estaba apostando. Borraba movimientos y mentía sobre la plata. Cuando finalmente lo hablé con mi familia, sentí que ya no tenía que resolverlo sola.</p>
+              <footer>Valentina, 16 años</footer>
+            </blockquote>
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“Me afectaba en la escuela”</p>
+              <p class="story__txt">Me quedaba hasta tarde mirando resultados y al día siguiente no podía concentrarme. Dejé de apostar y de a poco volví a ordenar mis horarios y mi cabeza.</p>
+              <footer>Anónimo, 16 años</footer>
+            </blockquote>
+            <blockquote class="story">
+              <div class="corner corner--story" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+              <p class="story__title">“Creía que era solo un juego”</p>
+              <p class="story__txt">Como estaba en el celular, no parecía algo serio. Pero me empezó a generar ansiedad y a ocupar demasiado tiempo. Alejarme de las apuestas fue la mejor decisión.</p>
+              <footer>Anónimo, 15 años</footer>
+            </blockquote>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__btn" data-prev aria-label="Testimonio anterior">←</button>
+            <div class="slider__dots" data-dots></div>
+            <button class="slider__btn" data-next aria-label="Testimonio siguiente">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AYUDA ===== -->
+    <section class="sec sec--band tex" id="ayuda" data-key="ayuda">
+      <div class="container">
+        <p class="label">ayuda en santa fe</p>
+        <h2 class="title">Hablarlo es el primer pase</h2>
+        <p class="lead">Escucha profesional gratuita de la Provincia (APRECOD).</p>
+      </div>
+
+      <div class="zocalo reveal">
+        <span class="zocalo__18">+18</span>
+        <div class="zocalo__msg">
+          <a href="tel:08002685640" class="zocalo__num">0800-268-5640</a>
+          <p>todos los días del año, de 8 a 24 h · o escribí por WhatsApp al <a href="https://wa.me/5493415407653" target="_blank" rel="noopener">341-540-7653</a></p>
+        </div>
+        <div class="zocalo__logo"><img src="assets/logo.svg" alt=""></div>
+      </div>
+
+      <div class="container">
+        <div class="help-grid">
+          <article class="help-card reveal">
+            <h3>atención presencial</h3>
+            <p class="help-card__sub">sin turno · lunes a viernes de 8 a 14 h</p>
+            <ul class="places">
+              <li><strong>Galpón de las Juventudes</strong>Av. Belgrano 950, Rosario</li>
+              <li><strong>Centro de Atención</strong>Bv. Seguí 5440, Rosario</li>
+              <li><strong>Centro de Atención</strong>Av. Gdor. Freyre 2074, Santa Fe</li>
+            </ul>
+          </article>
+
+          <article class="help-card reveal">
+            <h3>app StopApuestas</h3>
+            <p class="help-card__sub">gratis · Provincia y Lotería de Santa Fe</p>
+            <p>Control parental con dos apps: una para el adulto y otra para el celular del menor, que solo deja entrar a sitios y apps habilitados. Se ingresa con ID Ciudadana.</p>
+            <div class="store-links">
+              <a href="https://play.google.com/store/apps/details?id=com.stopapuestas.tutor" target="_blank" rel="noopener">Android · adulto</a>
+              <a href="https://play.google.com/store/apps/details?id=com.stopapuestas.minor" target="_blank" rel="noopener">Android · menor</a>
+              <a href="https://apps.apple.com/ar/app/stopapuestas-mayor/id6755892470" target="_blank" rel="noopener">iPhone · adulto</a>
+              <a href="https://apps.apple.com/ar/app/stopapuestas-menores-de-edad/id6755893618" target="_blank" rel="noopener">iPhone · menor</a>
+            </div>
+          </article>
+
+        </div>
+        <details class="more more--center reveal">
+          <summary><span>más recursos: familias y Línea 102</span></summary>
+          <div class="help-grid help-grid--more">
+          <article class="help-card">
+            <h3>para familias</h3>
+            <ul class="checks">
+              <li>Mantené una comunicación abierta para que pueda contarte qué hace.</li>
+              <li>Hablen de los riesgos económicos y emocionales de apostar.</li>
+              <li>Usá control parental para restringir sitios de apuestas.</li>
+              <li>Si sospechás un problema, buscá ayuda profesional.</li>
+            </ul>
+          </article>
+
+          <article class="help-card help-card--white">
+            <h3>línea 102</h3>
+            <p class="help-card__sub">niñas, niños y adolescentes · gratis y confidencial</p>
+            <p>Si sos menor y querés hablar con alguien de cualquier tema, también podés llamar al <a href="tel:102"><strong>102</strong></a>, las 24 horas.</p>
+            <a href="https://www.santafe.gob.ar/ms/juegocompulsivo/" target="_blank" rel="noopener" class="btn btn--green"><span>sitio oficial de la Provincia ↗</span></a>
+          </article>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER · zócalo ===== -->
+  <footer class="footer">
+    <div class="zocalo zocalo--footer">
+      <span class="zocalo__18">+18</span>
+      <div class="zocalo__msg">
+        <a href="tel:08002685640" class="zocalo__num">0800-268-5640</a>
+        <p>sí tenés problemas con la ludopatía o conocés a alguien que los tenga, comunicate</p>
+      </div>
+      <div class="zocalo__logo"><img src="assets/logo.svg" alt="Fuera de Juego"></div>
+    </div>
+    <div class="container footer__bottom">
+      <p><strong>FÚTBOL + APUESTAS · Fuera de juego</strong> — Trabajo Final Integrador · LabGSM, Cátedra Lovato · 2026 · <a href="proyecto.html">conocé nuestro TP</a></p>
+      <p>Si estás en peligro o en una emergencia, llamá al 911.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de ayuda (celular) -->
+  <a href="#ayuda" class="fab" aria-label="Pedir ayuda"><span>¿necesitás hablar?</span></a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
